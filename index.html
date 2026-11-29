@@ -15,31 +15,29 @@ body{background:#1e0a35;color:#fff;padding-bottom:120px}
 .search input{flex:1;border:0;outline:0;padding:13px 6px;font-size:14px;border-radius:12px}
 .banner-scroll{display:flex;gap:12px;overflow-x:auto;padding:12px 14px;scroll-snap-type:x mandatory}
 .banner-scroll::-webkit-scrollbar{display:none}
-.banner{min-width:88%;scroll-snap-align:center;border-radius:16px;padding:22px;background:linear-gradient(135deg,#7c3aed,#db2777,#f97316);min-height:160px;cursor:pointer;position:relative;overflow:hidden}
+.banner{min-width:88%;scroll-snap-align:center;border-radius:16px;padding:22px;background:linear-gradient(135deg,#7c3aed,#db2777,#f97316);min-height:160px;cursor:pointer}
 .banner2{background:linear-gradient(135deg,#f97316,#eab308,#16a34a)}
 .banner3{background:linear-gradient(135deg,#0ea5e9,#2563eb,#7c3aed)}
 .banner small{opacity:.9;letter-spacing:2px;font-weight:800}
 .banner h2{font-size:28px;line-height:1.05;margin:8px 0 14px}
 .banner span{background:#facc15;color:#000;font-size:12px;font-weight:800;padding:7px 12px;border-radius:20px}
 .sec{padding:8px 14px}
-.sec h2{font-size:19px;font-weight:900;margin:8px 0 10px;display:flex;justify-content:space-between;align-items:center}
-.sec h2 a{font-size:12px;color:#c4b5fd;text-decoration:none}
+.sec h2{font-size:19px;font-weight:900;margin:8px 0 10px}
 .games-scroll{display:flex;gap:12px;overflow-x:auto;padding:2px 14px 10px;scroll-snap-type:x mandatory}
 .games-scroll::-webkit-scrollbar{display:none}
-.game-item{min-width:96px;cursor:pointer;text-align:center}
-.game-box{width:96px;height:96px;border-radius:16px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;font-size:36px;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.game-item{min-width:96px;cursor:pointer;text-align:center;flex-shrink:0}
+.game-box{width:96px;height:96px;border-radius:16px;overflow:hidden;position:relative;display:flex;align-items:center;justify-content:center;font-size:36px}
 .game-item p{font-size:12px;font-weight:700;margin-top:7px;line-height:1.2}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .grid3 .game-box{width:100%;height:105px}
 .grid3 p{font-size:12px;font-weight:700;text-align:center;margin-top:6px}
-#formTopup{display:none;background:#fff;color:#111;border-radius:20px;margin:16px 14px;padding:18px;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+#formTopup{display:none;background:#fff;color:#111;border-radius:20px;margin:16px 14px;padding:18px}
 .row{display:flex;gap:8px}
 .row input{flex:1;padding:13px;border:1.5px solid #ddd;border-radius:12px;font-size:14px;min-width:0;outline:0}
-.row input:focus{border-color:#6d28d9}
-.btn-cek{background:#1e0a35;color:#fff;border:0;padding:13px 18px;border-radius:12px;font-weight:700;white-space:nowrap}
+.btn-cek{background:#1e0a35;color:#fff;border:0;padding:13px 18px;border-radius:12px;font-weight:700}
 .nom-wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:10px}
-.nom{border:2px solid #eee;border-radius:14px;padding:13px 8px;cursor:pointer;text-align:center;background:#fff;transition:.15s}
-.nom.active{border-color:#6d28d9;background:#ede9fe;transform:scale(1.02)}
+.nom{border:2px solid #eee;border-radius:14px;padding:13px 8px;cursor:pointer;text-align:center;background:#fff}
+.nom.active{border-color:#6d28d9;background:#ede9fe}
 .nom b{color:#111;display:block;font-size:14px} .nom span{color:#f97316;font-weight:800;font-size:13px}
 .pay{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .pay-item{border:2px solid #eee;border-radius:14px;padding:12px 6px;text-align:center;cursor:pointer;background:#fff}
@@ -48,7 +46,7 @@ body{background:#1e0a35;color:#fff;padding-bottom:120px}
 .pay-item p{font-size:12px;font-weight:700;margin-top:6px}
 .sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;color:#111;display:flex;align-items:center;gap:12px;padding:12px 14px;z-index:30;box-shadow:0 -4px 20px rgba(0,0,0,.15);border-radius:16px 16px 0 0}
 .btn-beli{flex:1;background:#f97316;color:#fff;border:0;padding:15px;border-radius:12px;font-weight:800;font-size:15px}
-.wa{position:fixed;right:14px;bottom:98px;background:#25D366;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;z-index:40;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.wa{position:fixed;right:14px;bottom:98px;background:#25D366;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;z-index:40}
 .badge{font-size:10px;background:#dcfce7;color:#166534;padding:3px 7px;border-radius:20px;font-weight:800}
 </style>
 </head>
@@ -59,10 +57,107 @@ body{background:#1e0a35;color:#fff;padding-bottom:120px}
 <div>🔍</div>
 <button class="btn-daftar" onclick="waCS()">Daftar</button>
 </div>
-
 <div class="search"><span>🔍</span><input id="cariGame" placeholder="Cari game... ML, FF, PUBG" oninput="filterGame()"></div>
-
 <div class="banner-scroll">
 <div class="banner" onclick="pilihGame('MLBB')"><small>MLBB • PROMO</small><h2>TOP UP<br>MURAH<br>DI FRL!</h2><span>TOP UP SEKARANG ▶</span></div>
 <div class="banner banner2" onclick="pilihGame('FF')"><small>FREE FIRE</small><h2>TOP UP<br>FF MURAH<br>1 MENIT!</h2><span>TOP UP SEKARANG ▶</span></div>
-<div class="banner banner3" onclick="pilihGame('PUBG')"><small>PUBG MOBILE</small><h2>TOP UP<br>UC MURAH<br>GARANSI!</h2><span>
+<div class="banner banner3" onclick="pilihGame('PUBG')"><small>PUBG MOBILE</small><h2>TOP UP<br>UC MURAH<br>GARANSI!</h2><span>TOP UP SEKARANG ▶</span></div>
+</div>
+<div class="sec"><h2>REKOMENDASI - GESER ▶</h2></div>
+<div class="games-scroll" id="listRekomendasi">
+<div class="game-item" onclick="pilihGame('MLBB')"><div class="game-box" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)">⚔️</div><p>Mobile Legends</p></div>
+<div class="game-item" onclick="pilihGame('FF')"><div class="game-box" style="background:linear-gradient(135deg,#f97316,#ea580c)">🔥</div><p>Free Fire</p></div>
+<div class="game-item" onclick="pilihGame('PUBG')"><div class="game-box" style="background:linear-gradient(135deg,#eab308,#a16207)">🎯</div><p>PUBG Mobile</p></div>
+<div class="game-item" onclick="pilihGame('Valorant')"><div class="game-box" style="background:linear-gradient(135deg,#ef4444,#991b1b)">💥</div><p>Valorant</p></div>
+<div class="game-item" onclick="pilihGame('Genshin')"><div class="game-box" style="background:linear-gradient(135deg,#38bdf8,#0369a1)">✨</div><p>Genshin</p></div>
+<div class="game-item" onclick="pilihGame('Roblox')"><div class="game-box" style="background:linear-gradient(135deg,#333,#111)">🧱</div><p>Roblox</p></div>
+</div>
+<div class="sec"><h2>UNGGULAN <span class="badge">● ONLINE</span></h2>
+<div class="grid3" id="listUnggulan">
+<div onclick="pilihGame('MLBB')"><div class="game-box" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)">⚔️</div><p>Mobile Legends</p></div>
+<div onclick="pilihGame('FF')"><div class="game-box" style="background:linear-gradient(135deg,#f97316,#ea580c)">🔥</div><p>Free Fire</p></div>
+<div onclick="pilihGame('PUBG')"><div class="game-box" style="background:linear-gradient(135deg,#eab308,#a16207)">🎯</div><p>PUBG Mobile</p></div>
+<div onclick="pilihGame('Valorant')"><div class="game-box" style="background:linear-gradient(135deg,#ef4444,#991b1b)">💥</div><p>Valorant</p></div>
+<div onclick="pilihGame('Genshin')"><div class="game-box" style="background:linear-gradient(135deg,#38bdf8,#0369a1)">✨</div><p>Genshin</p></div>
+<div onclick="pilihGame('Roblox')"><div class="game-box" style="background:linear-gradient(135deg,#333,#111)">🧱</div><p>Roblox</p></div>
+</div>
+</div>
+<div id="formTopup">
+<h3 id="judulGame">1. Top Up MLBB</h3>
+<p style="font-size:12px;color:#666;margin:4px 0 10px">Pastikan User ID & Server benar, salah ID tidak bisa refund!</p>
+<div class="row"><input type="text" id="userId" placeholder="Masukkan User ID" inputmode="numeric"><input type="text" id="serverId" placeholder="Server"><button class="btn-cek" onclick="cekID()">Cek</button></div>
+<p id="cekResult" style="font-size:13px;margin-top:8px;font-weight:700;color:#16a34a"></p>
+<h3 style="margin-top:16px">2. Pilih Nominal</h3>
+<div class="nom-wrap" id="nomWrap"></div>
+<h3 style="margin-top:16px">3. Pilih Pembayaran</h3>
+<div class="pay">
+<div class="pay-item" onclick="pilihPay(this,'DANA')"><div style="background:#118EEA">DANA</div><p>DANA</p></div>
+<div class="pay-item" onclick="pilihPay(this,'OVO')"><div style="background:#4C2A85">OVO</div><p>OVO</p></div>
+<div class="pay-item" onclick="pilihPay(this,'GoPay')"><div style="background:#00AA13">GoPay</div><p>GoPay</p></div>
+<div class="pay-item" onclick="pilihPay(this,'ShopeePay')"><div style="background:#EE4D2D">ShopeePay</div><p>ShopeePay</p></div>
+<div class="pay-item" onclick="pilihPay(this,'QRIS')"><div style="background:#111">QRIS</div><p>QRIS</p></div>
+<div class="pay-item" onclick="pilihPay(this,'Bank')"><div style="background:#64748b">BANK</div><p>Bank Transfer</p></div>
+</div>
+<div id="qrisBox" style="display:none;text-align:center;margin-top:12px;border:1px dashed #999;padding:12px;border-radius:12px"><b>Scan QRIS Ini</b><br><p style="font-size:12px;margin-top:6px">Ganti gambar ini dengan QRIS asli kamu</p></div>
+</div>
+<a class="wa" href="#" onclick="waCS();return false;">💬</a>
+<div class="sticky"><div><small>Total Bayar</small><br><b id="totalTxt" style="font-size:18px">Rp 0</b><br><small id="totalNote" style="color:#666">Pilih game dulu</small></div><button class="btn-beli" onclick="beli()">BELI SEKARANG</button></div>
+<script>
+var WA_NUMBER = "6289519286925";
+var gameNow="", nomNow="", hargaNow="", payNow="";
+var nominals={
+ "MLBB":[["86 Diamond","Rp 20.000"],["172 Diamond","Rp 39.500"],["257 Diamond","Rp 59.000"],["706 Diamond","Rp 160.000"],["Weekly Diamond Pass","Rp 28.500"],["Twilight Pass","Rp 145.000"]],
+ "FF":[["70 Diamond","Rp 10.000"],["140 Diamond","Rp 20.000"],["355 Diamond","Rp 50.000"],["720 Diamond","Rp 100.000"]],
+ "PUBG":[["60 UC","Rp 15.000"],["325 UC","Rp 75.000"],["660 UC","Rp 150.000"]],
+ "Valorant":[["475 VP","Rp 50.000"],["1000 VP","Rp 100.000"]],
+ "Genshin":[["60 Genesis","Rp 16.000"],["300+30 Genesis","Rp 79.000"]],
+ "Roblox":[["80 Robux","Rp 15.000"],["400 Robux","Rp 70.000"]]
+};
+function filterGame(){
+ var q=document.getElementById('cariGame').value.toLowerCase();
+ document.querySelectorAll('.game-item').forEach(el=>{ el.style.display = el.innerText.toLowerCase().includes(q) ? 'block':'none'; });
+}
+function waCS(){window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent("Halo FRL! Mau tanya top up"),"_blank");}
+function pilihGame(nama){
+ gameNow=nama; nomNow=""; hargaNow=""; payNow="";
+ document.getElementById("formTopup").style.display="block";
+ document.getElementById("judulGame").innerText="1. Top Up "+nama;
+ document.getElementById("cekResult").innerText="";
+ var list=nominals[nama]||nominals["MLBB"];
+ var html="";
+ for(var i=0;i<list.length;i++){html+='<div class="nom" onclick="pilihNom(this,\''+list[i][0]+'\',\''+list[i][1]+'\')"><b>'+list[i][0]+'</b><span>'+list[i][1]+'</span></div>';}
+ document.getElementById("nomWrap").innerHTML=html;
+ document.getElementById("formTopup").scrollIntoView({behavior:"smooth"});
+ document.getElementById("serverId").style.display=(nama=="FF")?"none":"block";
+ setTimeout(function(){var f=document.querySelector(".nom"); if(f) f.click(); var d=document.querySelectorAll(".pay-item")[0]; if(d) d.click();},100);
+}
+function pilihNom(el,nama,harga){
+ document.querySelectorAll(".nom").forEach(e=>e.classList.remove("active"));
+ el.classList.add("active"); nomNow=nama; hargaNow=harga;
+ document.getElementById("totalTxt").innerText=harga;
+ document.getElementById("totalNote").innerText=gameNow+" - "+nama;
+}
+function pilihPay(el,nama){
+ document.querySelectorAll(".pay-item").forEach(e=>e.classList.remove("active"));
+ el.classList.add("active"); payNow=nama;
+ document.getElementById("qrisBox").style.display=(nama=="QRIS")?"block":"none";
+}
+function cekID(){
+ var id=document.getElementById("userId").value;
+ var sv=document.getElementById("serverId").value;
+ if(!id){alert("Isi ID dulu!");return;}
+ document.getElementById("cekResult").innerText="✓ ID "+id+(sv?" ("+sv+")":"")+" - Pastikan sudah benar ya!";
+}
+function beli(){
+ var id=document.getElementById("userId").value;
+ var sv=document.getElementById("serverId").value;
+ if(!gameNow){alert("Pilih game dulu!");return;}
+ if(!id){alert("Isi ID dulu!");return;}
+ if(!nomNow){alert("Pilih nominal dulu!");return;}
+ if(!payNow){alert("Pilih pembayaran dulu!");return;}
+ var msg="Halo FRL! Mau Order:\n\n🎮 Game: "+gameNow+"\n💎 Nominal: "+nomNow+"\n💰 Harga: "+hargaNow+"\n🆔 ID: "+id+(sv?"\n🌐 Server: "+sv:"")+"\n💳 Bayar via: "+payNow+"\n\nMohon diproses ya!";
+ window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");
+}
+</script>
+</body>
+</html>
