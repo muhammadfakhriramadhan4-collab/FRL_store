@@ -15,9 +15,9 @@ body{background:#f1f5f9;color:#111;padding-bottom:130px}
 .search input{flex:1;border:0;outline:0;padding:13px 6px;font-size:14px;border-radius:12px}
 .banner-scroll{display:flex;gap:12px;overflow-x:auto;padding:12px 14px;scroll-snap-type:x mandatory}
 .banner-scroll::-webkit-scrollbar{display:none}
-.banner{min-width:88%;scroll-snap-align:center;border-radius:16px;padding:22px;background:linear-gradient(135deg,rgba(30,10,53,0.85),rgba(124,58,237,0.75)),url('https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=80') center/cover;min-height:160px;cursor:pointer;color:#fff;position:relative;overflow:hidden}
-.banner2{background:linear-gradient(135deg,rgba(154,52,18,0.85),rgba(234,88,12,0.75)),url('https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=800&q=80') center/cover}
-.banner3{background:linear-gradient(135deg,rgba(30,58,138,0.85),rgba(37,99,235,0.75)),url('https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=800&q=80') center/cover}
+.banner{min-width:88%;scroll-snap-align:center;border-radius:16px;padding:22px;background:linear-gradient(135deg,#7c3aed,#db2777,#f97316);min-height:160px;cursor:pointer;color:#fff}
+.banner2{background:linear-gradient(135deg,#f97316,#eab308,#16a34a)}
+.banner3{background:linear-gradient(135deg,#0ea5e9,#2563eb,#7c3aed)}
 .banner small{opacity:.9;letter-spacing:2px;font-weight:800}
 .banner h2{font-size:28px;line-height:1.05;margin:8px 0 14px}
 .banner span{background:#facc15;color:#000;font-size:12px;font-weight:800;padding:7px 12px;border-radius:20px}
@@ -27,16 +27,16 @@ body{background:#f1f5f9;color:#111;padding-bottom:130px}
 .sec h2{font-size:18px;font-weight:900;margin:8px 0 10px}
 .games-scroll{display:flex;gap:12px;overflow-x:auto;padding:2px 14px 10px;scroll-snap-type:x mandatory}
 .games-scroll::-webkit-scrollbar{display:none}
-.game-item{min-width:105px;cursor:pointer;text-align:center;flex-shrink:0}
-.game-box{width:105px;height:125px;border-radius:16px;overflow:hidden;background:#1e1b4b;border:1px solid #e2e8f0;position:relative;box-shadow:0 4px 10px rgba(0,0,0,0.08)}
-.game-box img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
-.game-item:active .game-box img,.grid3 > div:active .game-box img{transform:scale(0.95)}
-.game-item p{font-size:12px;font-weight:800;margin-top:7px;line-height:1.2;color:#111}
+.game-item{min-width:96px;cursor:pointer;text-align:center;flex-shrink:0}
+.game-box{width:96px;height:96px;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:900}
+.game-box b{font-size:22px;letter-spacing:1px}
+.game-box small{font-size:10px;opacity:.9;margin-top:2px;font-weight:700}
+.game-item p{font-size:12px;font-weight:700;margin-top:7px;line-height:1.2;color:#111}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.grid3 .game-box{width:100%;height:125px}
-.grid3 p{font-size:12px;font-weight:800;text-align:center;margin-top:6px}
+.grid3 .game-box{width:100%;height:105px}
+.grid3 p{font-size:12px;font-weight:700;text-align:center;margin-top:6px}
 .badge{font-size:11px;background:#fef3c7;color:#92400e;padding:4px 8px;border-radius:20px;font-weight:800}
-#formTopup{display:none;background:#fff;color:#111;border-radius:20px;margin:16px 14px;padding:18px;border:1px solid #e2e8f0;box-shadow:0 4px 20px rgba(0,0,0,.08)}
+#formTopup{display:none;background:#fff;color:#111;border-radius:20px;margin:16px 14px;padding:18px;border:1px solid #e2e8f0}
 .row{display:flex;gap:8px}
 .row input{flex:1;padding:13px;border:1.5px solid #ddd;border-radius:12px;font-size:14px;min-width:0;outline:0}
 .btn-cek{background:#1e0a35;color:#fff;border:0;padding:13px 18px;border-radius:12px;font-weight:700}
@@ -47,4 +47,139 @@ body{background:#f1f5f9;color:#111;padding-bottom:130px}
 .pay{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:12px}
 .pay-item{border:2px solid #eee;border-radius:14px;padding:12px 6px;text-align:center;cursor:pointer;background:#fff}
 .pay-item.active{border-color:#6d28d9;background:#ede9fe}
-.pay-item div{color:#fff;font-weight:
+.pay-item div{color:#fff;font-weight:800;padding:10px 4px;border-radius:8px;font-size:13px}
+.pay-item p{font-size:12px;font-weight:700;margin-top:6px}
+.bukti-scroll{display:flex;gap:10px;overflow-x:auto;padding:2px 14px 10px}
+.bukti-card{min-width:230px;background:#fff;border:1px solid #e2e8f0;border-radius:14px;padding:14px}
+.bukti-card b{font-size:14px}
+.bukti-card p{font-size:12px;color:#444;margin-top:4px;line-height:1.5}
+.cara{padding:10px 14px}
+.cara div{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:13px;margin-bottom:8px;font-size:13px}
+.faq{padding:10px 14px}
+.faq details{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-bottom:8px;font-size:13px}
+.footer{padding:20px 14px;text-align:center;font-size:12px;color:#64748b;line-height:1.7;background:#fff;margin-top:10px;border-top:1px solid #e2e8f0}
+.sticky{position:fixed;bottom:0;left:0;right:0;background:#fff;color:#111;display:flex;align-items:center;gap:12px;padding:12px 14px;z-index:30;box-shadow:0 -4px 20px rgba(0,0,0,.12);border-radius:16px 16px 0 0}
+.btn-beli{flex:1;background:#f97316;color:#fff;border:0;padding:15px;border-radius:12px;font-weight:800;font-size:15px}
+.wa{position:fixed;right:14px;bottom:98px;background:#25D366;width:52px;height:52px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;text-decoration:none;z-index:40}
+</style>
+</head>
+<body>
+<div class="top">
+<div style="font-size:22px">☰</div>
+<div class="logo">💎 FRL<br><span>TOP UP</span></div>
+<div style="color:#fff">🔍</div>
+<button class="btn-daftar" onclick="waCS()">Hubungi Kami</button>
+</div>
+<div class="search"><span>🔍</span><input id="cariGame" placeholder="Cari game... ML, FF, PUBG" oninput="filterGame()"></div>
+<div class="banner-scroll">
+<div class="banner" onclick="pilihGame('MLBB')"><small>MLBB • PROMO HARI INI</small><h2>TOP UP<br>MURAH<br>DI FRL!</h2><span>TOP UP SEKARANG ▶</span></div>
+<div class="banner banner2" onclick="pilihGame('FF')"><small>FREE FIRE</small><h2>TOP UP<br>FF MURAH<br>1 MENIT!</h2><span>TOP UP SEKARANG ▶</span></div>
+<div class="banner banner3" onclick="pilihGame('PUBG')"><small>PUBG MOBILE</small><h2>TOP UP<br>UC MURAH<br>GARANSI!</h2><span>TOP UP SEKARANG ▶</span></div>
+</div>
+<div class="trust">
+<div>⚡ Proses 1-5 Menit</div>
+<div>🛡️ 100% Aman & Legal</div>
+<div>⏰ Buka 08.00 - 23.00 WIB</div>
+<div>💬 Admin Fast Respon</div>
+</div>
+
+<div class="sec"><h2>REKOMENDASI - GESER ▶</h2></div>
+<div class="games-scroll">
+<div class="game-item" onclick="pilihGame('MLBB')"><div class="game-box" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)"><b>MLBB</b><small>MOBILE LEGENDS</small></div><p>Mobile Legends</p></div>
+<div class="game-item" onclick="pilihGame('FF')"><div class="game-box" style="background:linear-gradient(135deg,#f97316,#ea580c)"><b>FF</b><small>FREE FIRE</small></div><p>Free Fire</p></div>
+<div class="game-item" onclick="pilihGame('PUBG')"><div class="game-box" style="background:linear-gradient(135deg,#eab308,#a16207)"><b>PUBG</b><small>PUBG MOBILE</small></div><p>PUBG Mobile</p></div>
+<div class="game-item" onclick="pilihGame('Valorant')"><div class="game-box" style="background:linear-gradient(135deg,#ef4444,#991b1b)"><b>VALO</b><small>VALORANT</small></div><p>Valorant</p></div>
+<div class="game-item" onclick="pilihGame('Genshin')"><div class="game-box" style="background:linear-gradient(135deg,#38bdf8,#0369a1)"><b>GI</b><small>GENSHIN</small></div><p>Genshin Impact</p></div>
+<div class="game-item" onclick="pilihGame('Roblox')"><div class="game-box" style="background:linear-gradient(135deg,#333,#111)"><b>RBX</b><small>ROBLOX</small></div><p>Roblox</p></div>
+</div>
+
+<div class="sec"><h2>UNGGULAN <span class="badge">⏰ Buka 08.00 - 23.00 WIB</span></h2>
+<div class="grid3">
+<div onclick="pilihGame('MLBB')"><div class="game-box" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)"><b>MLBB</b><small>MOBILE LEGENDS</small></div><p>Mobile Legends</p></div>
+<div onclick="pilihGame('FF')"><div class="game-box" style="background:linear-gradient(135deg,#f97316,#ea580c)"><b>FF</b><small>FREE FIRE</small></div><p>Free Fire</p></div>
+<div onclick="pilihGame('PUBG')"><div class="game-box" style="background:linear-gradient(135deg,#eab308,#a16207)"><b>PUBG</b><small>PUBG MOBILE</small></div><p>PUBG Mobile</p></div>
+<div onclick="pilihGame('Valorant')"><div class="game-box" style="background:linear-gradient(135deg,#ef4444,#991b1b)"><b>VALO</b><small>VALORANT</small></div><p>Valorant</p></div>
+<div onclick="pilihGame('Genshin')"><div class="game-box" style="background:linear-gradient(135deg,#38bdf8,#0369a1)"><b>GI</b><small>GENSHIN</small></div><p>Genshin</p></div>
+<div onclick="pilihGame('Roblox')"><div class="game-box" style="background:linear-gradient(135deg,#333,#111)"><b>RBX</b><small>ROBLOX</small></div><p>Roblox</p></div>
+</div>
+</div>
+
+<div id="formTopup">
+<h3 id="judulGame">1. Top Up MLBB</h3>
+<p style="font-size:12px;color:#666;margin:4px 0 10px">⚠️ Pastikan User ID & Server benar. Salah ID tidak bisa refund!</p>
+<div class="row"><input type="text" id="userId" placeholder="Masukkan User ID" inputmode="numeric"><input type="text" id="serverId" placeholder="Server"><button class="btn-cek" onclick="cekID()">Cek</button></div>
+<p id="cekResult" style="font-size:13px;margin-top:8px;font-weight:700;color:#16a34a"></p>
+<h3 style="margin-top:16px">2. Pilih Nominal</h3>
+<div class="nom-wrap" id="nomWrap"></div>
+<h3 style="margin-top:16px">3. Pilih Pembayaran</h3>
+<div class="pay">
+<div class="pay-item" onclick="pilihPay(this,'DANA')"><div style="background:#118EEA">DANA</div><p>DANA</p></div>
+<div class="pay-item" onclick="pilihPay(this,'OVO')"><div style="background:#4C2A85">OVO</div><p>OVO</p></div>
+<div class="pay-item" onclick="pilihPay(this,'GoPay')"><div style="background:#00AA13">GoPay</div><p>GoPay</p></div>
+<div class="pay-item" onclick="pilihPay(this,'ShopeePay')"><div style="background:#EE4D2D">ShopeePay</div><p>ShopeePay</p></div>
+<div class="pay-item" onclick="pilihPay(this,'QRIS')"><div style="background:#111">QRIS</div><p>QRIS</p></div>
+<div class="pay-item" onclick="pilihPay(this,'Bank')"><div style="background:#64748b">BANK</div><p>Bank Transfer</p></div>
+</div>
+<div id="qrisBox" style="display:none;text-align:center;margin-top:12px;border:1px dashed #999;padding:12px;border-radius:12px"><b>Scan QRIS Ini</b><br><p style="font-size:12px;margin-top:6px">Ganti dengan QRIS asli kamu.</p></div>
+</div>
+
+<div class="sec"><h2>BUKTI TRANSAKSI ✅</h2></div>
+<div class="bukti-scroll">
+<div class="bukti-card"><b>⭐⭐⭐⭐⭐ Andi - Jakarta</b><p>Order: 86 Diamond MLBB<br>Status: <span style="color:#16a34a;font-weight:800">✓ BERHASIL - 2 Menit</span><br><small>Bukti transfer tersedia di WA Admin</small></p></div>
+<div class="bukti-card"><b>⭐⭐⭐⭐⭐ Sari - Bandung</b><p>Order: 70 Diamond FF<br>Status: <span style="color:#16a34a;font-weight:800">✓ BERHASIL - 3 Menit</span><br><small>Bukti transfer tersedia di WA Admin</small></p></div>
+<div class="bukti-card"><b>⭐⭐⭐⭐⭐ Budi - Surabaya</b><p>Order: 60 UC PUBG<br>Status: <span style="color:#16a34a;font-weight:800">✓ BERHASIL - 1 Menit</span><br><small>Bukti transfer tersedia di WA Admin</small></p></div>
+</div>
+<p style="padding:0 14px;font-size:11px;color:#64748b">* Kami toko baru, tapi kami garansi 100% uang kembali jika gagal.</p>
+
+<div class="cara">
+<h2 style="font-size:18px;margin:10px 0">CARA ORDER</h2>
+<div><b>1.</b> Pilih Game yang mau di top up</div>
+<div><b>2.</b> Masukkan User ID & Server dengan benar</div>
+<div><b>3.</b> Pilih Nominal Diamond / UC / VP</div>
+<div><b>4.</b> Pilih Pembayaran DANA / OVO / QRIS</div>
+<div><b>5.</b> Klik BELI, langsung ke WhatsApp Admin</div>
+<div><b>6.</b> Bayar, kirim bukti, diamond langsung diproses!</div>
+</div>
+
+<div class="faq">
+<h2 style="font-size:18px;margin:10px 0">TANYA JAWAB</h2>
+<details><summary><b>Berapa lama proses top up?</b></summary><p style="margin-top:6px">Rata-rata 1-5 menit setelah pembayaran dikonfirmasi admin.</p></details>
+<details><summary><b>Apakah aman?</b></summary><p style="margin-top:6px">100% aman & legal. Garansi uang kembali jika gagal.</p></details>
+<details><summary><b>Salah ID bisa refund?</b></summary><p style="margin-top:6px">Tidak bisa, karena diamond sudah masuk ke ID tersebut. Cek ID 2x sebelum bayar!</p></details>
+<details><summary><b>Jam berapa admin online?</b></summary><p style="margin-top:6px">Admin online 08.00 - 23.00 WIB setiap hari.</p></details>
+</div>
+
+<div class="footer">
+<b style="font-size:16px;color:#111">💎 FRL TOP UP</b><br>
+Top Up Game Murah, Cepat & Terpercaya<br>
+Mobile Legends • Free Fire • PUBG • Valorant • Genshin<br><br>
+📸 Instagram: @frl.topup<br>
+🎵 TikTok: @frl.topup<br>
+💬 WhatsApp: 0895-1928-6925<br>
+⏰ Buka Setiap Hari 08.00 - 23.00 WIB<br><br>
+© 2026 FRL TOP UP - All Rights Reserved
+</div>
+
+<a class="wa" href="#" onclick="waCS();return false;">💬</a>
+<div class="sticky"><div><small>Total Bayar</small><br><b id="totalTxt" style="font-size:18px">Rp 0</b><br><small id="totalNote" style="color:#666">Pilih game dulu</small></div><button class="btn-beli" onclick="beli()">BELI SEKARANG</button></div>
+<script>
+var WA_NUMBER = "6289519286925";
+var gameNow="", nomNow="", hargaNow="", payNow="";
+var nominals={
+ "MLBB":[["86 Diamond","Rp 20.000","Rp 24.000"],["172 Diamond","Rp 39.500","Rp 45.000"],["257 Diamond","Rp 59.000","Rp 65.000"],["706 Diamond","Rp 160.000","Rp 175.000"],["Weekly Diamond Pass","Rp 28.500","Rp 32.000"],["Twilight Pass","Rp 145.000","Rp 160.000"]],
+ "FF":[["70 Diamond","Rp 10.000","Rp 12.000"],["140 Diamond","Rp 20.000","Rp 23.000"],["355 Diamond","Rp 50.000","Rp 55.000"],["720 Diamond","Rp 100.000","Rp 110.000"]],
+ "PUBG":[["60 UC","Rp 15.000","Rp 18.000"],["325 UC","Rp 75.000","Rp 82.000"],["660 UC","Rp 150.000","Rp 165.000"]],
+ "Valorant":[["475 VP","Rp 50.000","Rp 55.000"],["1000 VP","Rp 100.000","Rp 110.000"]],
+ "Genshin":[["60 Genesis","Rp 16.000","Rp 19.000"],["300+30 Genesis","Rp 79.000","Rp 85.000"]],
+ "Roblox":[["80 Robux","Rp 15.000","Rp 18.000"],["400 Robux","Rp 70.000","Rp 75.000"]]
+};
+function filterGame(){var q=document.getElementById('cariGame').value.toLowerCase();document.querySelectorAll('.game-item').forEach(el=>{el.style.display=el.innerText.toLowerCase().includes(q)?'block':'none';});}
+function waCS(){window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent("Halo FRL! Mau tanya top up"),"_blank");}
+function pilihGame(nama){gameNow=nama;nomNow="";hargaNow="";payNow="";document.getElementById("formTopup").style.display="block";document.getElementById("judulGame").innerText="1. Top Up "+nama;document.getElementById("cekResult").innerText="";var list=nominals[nama]||nominals["MLBB"];var html="";for(var i=0;i<list.length;i++){html+='<div class="nom" onclick="pilihNom(this,\''+list[i][0]+'\',\''+list[i][1]+'\')"><b>'+list[i][0]+'</b><del>'+list[i][2]+'</del><span>'+list[i][1]+'</span></div>';}document.getElementById("nomWrap").innerHTML=html;document.getElementById("formTopup").scrollIntoView({behavior:"smooth"});document.getElementById("serverId").style.display=(nama=="FF")?"none":"block";setTimeout(function(){var f=document.querySelector(".nom");if(f)f.click();var d=document.querySelectorAll(".pay-item")[0];if(d)d.click();},100);}
+function pilihNom(el,nama,harga){document.querySelectorAll(".nom").forEach(e=>e.classList.remove("active"));el.classList.add("active");nomNow=nama;hargaNow=harga;document.getElementById("totalTxt").innerText=harga;document.getElementById("totalNote").innerText=gameNow+" - "+nama;}
+function pilihPay(el,nama){document.querySelectorAll(".pay-item").forEach(e=>e.classList.remove("active"));el.classList.add("active");payNow=nama;document.getElementById("qrisBox").style.display=(nama=="QRIS")?"block":"none";}
+function cekID(){var id=document.getElementById("userId").value;var sv=document.getElementById("serverId").value;if(!id){alert("Isi ID dulu!");return;}document.getElementById("cekResult").innerText="✓ ID "+id+(sv?" ("+sv+")":"")+" - Pastikan sudah benar ya!";}
+function beli(){var id=document.getElementById("userId").value;var sv=document.getElementById("serverId").value;if(!gameNow){alert("Pilih game dulu!");return;}if(!id){alert("Isi ID dulu!");return;}if(!nomNow){alert("Pilih nominal dulu!");return;}if(!payNow){alert("Pilih pembayaran dulu!");return;}var msg="Halo FRL! Mau Order:\n\n🎮 Game: "+gameNow+"\n💎 Nominal: "+nomNow+"\n💰 Harga: "+hargaNow+"\n🆔 ID: "+id+(sv?"\n🌐 Server: "+sv:"")+"\n💳 Bayar via: "+payNow+"\n\nMohon diproses ya!";window.open("https://wa.me/"+WA_NUMBER+"?text="+encodeURIComponent(msg),"_blank");}
+</script>
+</body>
+</html>
