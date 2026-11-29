@@ -28,9 +28,8 @@ body{background:#f1f5f9;color:#111;padding-bottom:130px}
 .games-scroll{display:flex;gap:12px;overflow-x:auto;padding:2px 14px 10px;scroll-snap-type:x mandatory}
 .games-scroll::-webkit-scrollbar{display:none}
 .game-item{min-width:96px;cursor:pointer;text-align:center;flex-shrink:0}
-.game-box{width:96px;height:96px;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;font-weight:900}
-.game-box b{font-size:22px;letter-spacing:1px}
-.game-box small{font-size:10px;opacity:.9;margin-top:2px;font-weight:700}
+.game-box{width:96px;height:96px;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;background:#111}
+.game-box img{width:100%;height:100%;object-fit:cover;display:block}
 .game-item p{font-size:12px;font-weight:700;margin-top:7px;line-height:1.2;color:#111}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 .grid3 .game-box{width:100%;height:105px}
@@ -85,22 +84,22 @@ body{background:#f1f5f9;color:#111;padding-bottom:130px}
 
 <div class="sec"><h2>REKOMENDASI - GESER ▶</h2></div>
 <div class="games-scroll">
-<div class="game-item" onclick="pilihGame('MLBB')"><div class="game-box" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)"><b>MLBB</b><small>MOBILE LEGENDS</small></div><p>Mobile Legends</p></div>
-<div class="game-item" onclick="pilihGame('FF')"><div class="game-box" style="background:linear-gradient(135deg,#f97316,#ea580c)"><b>FF</b><small>FREE FIRE</small></div><p>Free Fire</p></div>
-<div class="game-item" onclick="pilihGame('PUBG')"><div class="game-box" style="background:linear-gradient(135deg,#eab308,#a16207)"><b>PUBG</b><small>PUBG MOBILE</small></div><p>PUBG Mobile</p></div>
-<div class="game-item" onclick="pilihGame('Valorant')"><div class="game-box" style="background:linear-gradient(135deg,#ef4444,#991b1b)"><b>VALO</b><small>VALORANT</small></div><p>Valorant</p></div>
-<div class="game-item" onclick="pilihGame('Genshin')"><div class="game-box" style="background:linear-gradient(135deg,#38bdf8,#0369a1)"><b>GI</b><small>GENSHIN</small></div><p>Genshin Impact</p></div>
-<div class="game-item" onclick="pilihGame('Roblox')"><div class="game-box" style="background:linear-gradient(135deg,#333,#111)"><b>RBX</b><small>ROBLOX</small></div><p>Roblox</p></div>
+<div class="game-item" onclick="pilihGame('MLBB')"><div class="game-box"><img src="IMG_2576.jpeg" alt="MLBB"></div><p>Mobile Legends</p></div>
+<div class="game-item" onclick="pilihGame('FF')"><div class="game-box"><img src="IMG_2577.jpeg" alt="FF"></div><p>Free Fire</p></div>
+<div class="game-item" onclick="pilihGame('Genshin')"><div class="game-box"><img src="IMG_2578.jpeg" alt="Genshin"></div><p>Genshin Impact</p></div>
+<div class="game-item" onclick="pilihGame('Valorant')"><div class="game-box"><img src="IMG_2579.jpeg" alt="Valorant"></div><p>Valorant</p></div>
+<div class="game-item" onclick="pilihGame('PUBG')"><div class="game-box"><img src="IMG_2580.jpeg" alt="PUBG"></div><p>PUBG Mobile</p></div>
+<div class="game-item" onclick="pilihGame('Roblox')"><div class="game-box"><img src="IMG_2581.jpeg" alt="Roblox"></div><p>Roblox</p></div>
 </div>
 
 <div class="sec"><h2>UNGGULAN <span class="badge">⏰ Buka 08.00 - 23.00 WIB</span></h2>
 <div class="grid3">
-<div onclick="pilihGame('MLBB')"><div class="game-box" style="background:linear-gradient(135deg,#7c3aed,#4c1d95)"><b>MLBB</b><small>MOBILE LEGENDS</small></div><p>Mobile Legends</p></div>
-<div onclick="pilihGame('FF')"><div class="game-box" style="background:linear-gradient(135deg,#f97316,#ea580c)"><b>FF</b><small>FREE FIRE</small></div><p>Free Fire</p></div>
-<div onclick="pilihGame('PUBG')"><div class="game-box" style="background:linear-gradient(135deg,#eab308,#a16207)"><b>PUBG</b><small>PUBG MOBILE</small></div><p>PUBG Mobile</p></div>
-<div onclick="pilihGame('Valorant')"><div class="game-box" style="background:linear-gradient(135deg,#ef4444,#991b1b)"><b>VALO</b><small>VALORANT</small></div><p>Valorant</p></div>
-<div onclick="pilihGame('Genshin')"><div class="game-box" style="background:linear-gradient(135deg,#38bdf8,#0369a1)"><b>GI</b><small>GENSHIN</small></div><p>Genshin</p></div>
-<div onclick="pilihGame('Roblox')"><div class="game-box" style="background:linear-gradient(135deg,#333,#111)"><b>RBX</b><small>ROBLOX</small></div><p>Roblox</p></div>
+<div onclick="pilihGame('MLBB')"><div class="game-box"><img src="IMG_2576.jpeg" alt="MLBB"></div><p>Mobile Legends</p></div>
+<div onclick="pilihGame('FF')"><div class="game-box"><img src="IMG_2577.jpeg" alt="FF"></div><p>Free Fire</p></div>
+<div onclick="pilihGame('Genshin')"><div class="game-box"><img src="IMG_2578.jpeg" alt="Genshin"></div><p>Genshin</p></div>
+<div onclick="pilihGame('Valorant')"><div class="game-box"><img src="IMG_2579.jpeg" alt="Valorant"></div><p>Valorant</p></div>
+<div onclick="pilihGame('PUBG')"><div class="game-box"><img src="IMG_2580.jpeg" alt="PUBG"></div><p>PUBG Mobile</p></div>
+<div onclick="pilihGame('Roblox')"><div class="game-box"><img src="IMG_2581.jpeg" alt="Roblox"></div><p>Roblox</p></div>
 </div>
 </div>
 
